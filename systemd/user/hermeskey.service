@@ -1,7 +1,6 @@
 [Unit]
 Description=HermesKey prewarmed faster-whisper server
 After=graphical-session.target
-Wants=graphical-session.target
 
 [Service]
 Type=simple
